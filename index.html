@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#101d20">
+<title>安哥拉兔 · 影像手记</title>
+<link rel="icon" href="./rabbit.svg">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<symbol id="play" viewBox="0 0 24 24"><path fill="currentColor" d="M6 4.75q0-2.2 2-1L21 11q1.6 1 0 2L8 20.25q-2 1.2-2-1Z"/></symbol>
+<symbol id="arrow" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+</defs></svg>
+<main>
+<section id="home" class="hero">
+<header>
+<a class="logo" href="#home"><img src="./rabbit.svg" alt="" width="44" height="48">安哥拉兔</a>
+<nav><a href="#home">首页</a><a href="#works">作品</a><a href="#about">关于我</a></nav>
+<button id="sound" aria-label="播放背景音乐" aria-pressed="false"><span class="bars" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span><span id="soundtext">声音关</span></button>
+</header>
+<div class="intro">
+<div class="kicker"><b></b> ANGORA RABBIT</div>
+<h1><img src="./name.svg" alt="安哥拉兔"></h1>
+<p>用镜头，记下江海与校园的四季。</p>
+<button class="watch" data-film="0"><span><svg><use href="#play"/></svg></span>播放代表作</button>
+</div>
+<a class="scroll" href="#works" aria-label="向下浏览作品"><svg><use href="#arrow"/></svg>SCROLL</a>
+<audio id="bg" loop preload="none" src="./dusk.mp3"></audio>
+</section>
+<section id="works" class="wrap">
+<div class="head"><h2>影像作品<small>SELECTED FILMS</small></h2>
+<div class="tabs" role="group" aria-label="分类筛选"><button aria-pressed="true">全部</button><button aria-pressed="false">城市</button><button aria-pressed="false">校园</button><button aria-pressed="false">动画</button></div></div>
+<div class="films">
+<button class="card" data-film="0" data-type="城市"><span class="cover"><img src="./0.jpg" alt="云雾中的狼山"><em>00:23</em><span class="go"><svg><use href="#play"/></svg></span></span><strong>江海相逢</strong><span class="note">南通 · 城市实景</span></button>
+<button class="card" data-film="1" data-type="校园"><span class="cover"><img src="./1.jpg" alt="图书馆里的学生"><em>00:39</em><span class="go"><svg><use href="#play"/></svg></span></span><strong>草木关情</strong><span class="note">南京中医药大学 · 仙林校区</span></button>
+<button class="card" data-film="2" data-type="动画"><span class="cover"><img src="./2.jpg" alt="日落时的苏通大桥插画"><em>00:24</em><span class="go"><svg><use href="#play"/></svg></span></span><strong>圆弧里的南通</strong><span class="note">南通 · SVG 动画</span></button>
+</div>
+</section>
+<section class="wrap" id="about"><div class="portrait" role="img" aria-label="江边看落日的安哥拉兔"></div>
+<div><h2>关于我<small>ABOUT ME</small></h2><h3>你好，我是安哥拉兔。</h3>
+<p>在抖音上，我用这个名字分享短片。这里收着我喜欢的几个瞬间，狼山还没散的雾，校园里翻开的书，还有风吹过蓝印花布的样子。</p>
+<p>同一座南通，我剪了两次。一次从滩涂上的日出开始，一次从一道圆弧开始。</p>
+<button class="listen" id="listen">听听江边的声音 <span>♫</span></button></div></section>
+</main>
+<footer class="wrap"><span>© 安哥拉兔</span><button id="credits">素材与制作</button><a href="#home">回到顶部 ↑</a></footer>
+<dialog id="player" aria-labelledby="filmname"><div class="row"><h3 id="filmname"></h3><button class="close" aria-label="关闭播放器">×</button></div>
+<video controls playsinline preload="none"></video><div class="row"><span id="desc"></span><button id="next">下一部 <svg><use href="#arrow"/></svg></button></div></dialog>
+<dialog id="details" aria-labelledby="sourcehead"><div class="row"><h3 id="sourcehead">素材与制作</h3><button class="close" aria-label="关闭">×</button></div>
+<p>《江海相逢》使用<a href="https://www.nantong.gov.cn/ntsrmzf/" target="_blank" rel="noopener">南通市人民政府网站</a>首页视频，画面经裁切和局部修复。配乐和环境声为后期制作。</p>
+<p>《草木关情》使用已有校园项目素材，呈现南京中医药大学仙林校区。《圆弧里的南通》通过 SVG 矢量绘制和动画制作。</p>
+<p>首页插画由 AI 辅助生成。背景音乐使用 VSCO 2 CE 乐器采样和 Freesound 实录音效。</p><a href="./credits.txt" target="_blank" rel="noopener">查看声音来源 ↗</a></dialog>
+<script src="site.js"></script>
+</body></html>
